@@ -1,5 +1,3 @@
-### Hello there! 👋
-
 <!-- commitchi:start -->
 ![Commitchi](commitchi.svg?v=76ccf92af1)
 
