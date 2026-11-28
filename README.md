@@ -13,6 +13,6 @@ Level: Baby | Streak: 1 days | Mood: Happy
 <!-- commitchi:end -->
 
 <!-- pushquest:start -->
-<p><img src="pushquest.svg?v=dd388e34" alt="Pushquest — ultima camera: Sagrato oscura" /></p>
-<p><em>Pushquest — ultima camera: Sagrato oscura</em></p>
+<p><img src="pushquest.svg?v=69bf3bbf" alt="Pushquest — ultima camera: Pushquest" /></p>
+<p><em>Pushquest — ultima camera: Pushquest</em></p>
 <!-- pushquest:end -->
