@@ -1,0 +1,17 @@
+name: Pushquest
+on:
+  schedule:
+    - cron: "47 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: DarisCappelletti/pushquest@v1
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
