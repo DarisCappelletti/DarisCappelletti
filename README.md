@@ -1,13 +1,13 @@
 ### Hello there! 👋
 
 <!-- commitchi:start -->
-![Commitchi](commitchi.svg?v=8809f5ba1c)
+![Commitchi](commitchi.svg?v=76ccf92af1)
 
-Level: Adult | Streak: 13 days | Mood: Happy
+Level: Baby | Streak: 1 days | Mood: Happy
 
 - Days lived: 1
 
-- Best streak: 13 days
+- Best streak: 1 days
 
-- Last evolution: adult (2026-11-28)
+- Last evolution: baby (2026-11-28)
 <!-- commitchi:end -->
