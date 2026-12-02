@@ -11,6 +11,6 @@ Level: Baby | Streak: 1 days | Mood: Happy
 <!-- commitchi:end -->
 
 <!-- pushquest:start -->
-<p><img src="pushquest.svg?v=ccb2a665" alt="Pushquest — ultima camera: Grotta ardente" /></p>
+<p><img src="pushquest.svg?v=6f8293e7" alt="Pushquest — ultima camera: Grotta ardente" /></p>
 <p><em>Pushquest — ultima camera: Grotta ardente</em></p>
 <!-- pushquest:end -->
